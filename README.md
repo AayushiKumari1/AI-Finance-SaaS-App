@@ -35,5 +35,3 @@ A full-stack personal finance SaaS that helps users track income and expenses, u
 | Scheduling     | node-cron                                               |
 
 ---
-
-[Live Demo](https://your-demo-url.com)
